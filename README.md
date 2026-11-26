@@ -57,3 +57,10 @@ From the layer names and operation graphs of the converted model (`mnist_cnn_Pru
 
 ## Author
 Ezechiel Tonkeme
+
+---
+
+## Picture
+<img width="464" height="676" alt="image" src="https://github.com/user-attachments/assets/2ebfd97a-f5bf-4294-b876-363e4fbfac09" />
+
+
